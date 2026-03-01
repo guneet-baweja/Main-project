@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+.DS_Store
+.env
+ai_model/venv/
+node_modules/
+ai_model/dataset/
+ai_model/*.h5
+.vscode/

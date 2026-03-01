@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food Waste Platform Dashboard</title>
+    <style>
+        body{
+            font-family: Arial;
+            background:#f2f2f2;
+            text-align:center;
+            padding:40px;
+        }
+
+        .card{
+            background:white;
+            padding:20px;
+            width:400px;
+            margin:20px auto;
+            border-radius:10px;
+            box-shadow:0 0 10px rgba(0,0,0,0.1);
+        }
+
+        input, textarea, button{
+            width:90%;
+            padding:10px;
+            margin:8px;
+        }
+
+        button{
+            background:#28a745;
+            color:white;
+            border:none;
+            cursor:pointer;
+        }
+
+        button:hover{
+            background:#218838;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>Food Waste Platform Dashboard</h1>
+
+<!-- AI IMAGE PREDICTION -->
+<div class="card">
+    <h2>Upload Food Image</h2>
+
+    <input type="file" id="image">
+
+    <br><br>
+
+    <button onclick="predict()">Predict Category (AI)</button>
+
+    <h3 id="prediction"></h3>
+</div>
+
+<!-- CREATE WASTE LISTING -->
+<div class="card">
+    <h2>Create Waste Listing</h2>
+
+    <input id="title" placeholder="Food Title">
+
+    <textarea id="description" placeholder="Description"></textarea>
+
+    <input id="quantity" placeholder="Quantity (e.g. 10 plates)">
+
+    <input id="category" placeholder="Category (auto from AI)">
+
+    <button onclick="createWaste()">Submit Waste</button>
+
+    <h3 id="result"></h3>
+</div>
+
+<script src="dashboard.js"></script>
+
+</body>
+</html>
